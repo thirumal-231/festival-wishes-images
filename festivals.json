@@ -1,0 +1,137 @@
+{
+  "version": 29979952,
+  "festivals": [
+    {
+      "id": "bhogi-2027",
+      "date": "2027-01-14",
+      "nameTe": "భోగి",
+      "greetingTe": "భోగి శుభాకాంక్షలు",
+      "backgrounds": [
+        "bhogi-f68cffc50c.webp",
+        "bhogi-6e961eaaaf.webp",
+        "bhogi-738363c0f0.webp"
+      ]
+    },
+    {
+      "id": "sankranti-2027",
+      "date": "2027-01-15",
+      "nameTe": "సంక్రాంతి",
+      "greetingTe": "సంక్రాంతి శుభాకాంక్షలు",
+      "backgrounds": [
+        "sankranti-1cf4b8ac43.webp",
+        "sankranti-72b3290708.webp",
+        "sankranti-5ebbfb818d.webp"
+      ]
+    },
+    {
+      "id": "kanuma-2027",
+      "date": "2027-01-16",
+      "nameTe": "కనుమ",
+      "greetingTe": "కనుమ శుభాకాంక్షలు",
+      "backgrounds": [
+        "kanuma-adbcbda837.webp",
+        "kanuma-2a1fd9b7d8.webp",
+        "kanuma-3740614f8c.webp"
+      ]
+    },
+    {
+      "id": "shivaratri-2027",
+      "date": "2027-03-06",
+      "nameTe": "మహా శివరాత్రి",
+      "greetingTe": "మహా శివరాత్రి శుభాకాంక్షలు",
+      "backgrounds": [
+        "shivaratri-bd89c2cade.webp",
+        "shivaratri-b0bbd1c585.webp",
+        "shivaratri-04205e21a5.webp"
+      ]
+    },
+    {
+      "id": "ugadi-2027",
+      "date": "2027-04-07",
+      "nameTe": "ఉగాది",
+      "greetingTe": "ఉగాది శుభాకాంక్షలు",
+      "backgrounds": [
+        "ugadi-fd16d370e1.webp",
+        "ugadi-9cdf72f3ca.webp",
+        "ugadi-e2df153677.webp"
+      ]
+    },
+    {
+      "id": "ramanavami-2027",
+      "date": "2027-04-15",
+      "nameTe": "శ్రీరామ నవమి",
+      "greetingTe": "శ్రీరామ నవమి శుభాకాంక్షలు",
+      "backgrounds": [
+        "ramanavami-1d3a4d33bc.webp",
+        "ramanavami-dd15ece676.webp",
+        "ramanavami-b487ccee60.webp"
+      ]
+    },
+    {
+      "id": "varalakshmi-2027",
+      "date": "2027-08-13",
+      "nameTe": "వరలక్ష్మీ వ్రతం",
+      "greetingTe": "వరలక్ష్మీ వ్రతం శుభాకాంక్షలు",
+      "backgrounds": [
+        "varalakshmi-89bbbb8c4d.webp",
+        "varalakshmi-764f856deb.webp",
+        "varalakshmi-e43678317d.webp"
+      ]
+    },
+    {
+      "id": "vinayaka-2027",
+      "date": "2027-09-04",
+      "nameTe": "వినాయక చవితి",
+      "greetingTe": "వినాయక చవితి శుభాకాంక్షలు",
+      "backgrounds": [
+        "vinayaka-3d0bc294bc.webp",
+        "vinayaka-f0af69bd9f.webp",
+        "vinayaka-34248145bf.webp"
+      ]
+    },
+    {
+      "id": "bathukamma-2027",
+      "date": "2027-10-07",
+      "nameTe": "సద్దుల బతుకమ్మ",
+      "greetingTe": "సద్దుల బతుకమ్మ శుభాకాంక్షలు",
+      "backgrounds": [
+        "bathukamma-8761e910a4.webp",
+        "bathukamma-1b35b0fb84.webp",
+        "bathukamma-3eac3802a0.webp"
+      ]
+    },
+    {
+      "id": "dasara-2027",
+      "date": "2027-10-09",
+      "nameTe": "దసరా",
+      "greetingTe": "దసరా శుభాకాంక్షలు",
+      "backgrounds": [
+        "dasara-9fccae7e58.webp",
+        "dasara-ff9c483572.webp",
+        "dasara-f366c5e9d8.webp"
+      ]
+    },
+    {
+      "id": "diwali-2027",
+      "date": "2027-10-29",
+      "nameTe": "దీపావళి",
+      "greetingTe": "దీపావళి శుభాకాంక్షలు",
+      "backgrounds": [
+        "diwali-3035f166c1.webp",
+        "diwali-bdd06b0421.webp",
+        "diwali-ebc56a0c6d.webp"
+      ]
+    },
+    {
+      "id": "newyear-2028",
+      "date": "2028-01-01",
+      "nameTe": "నూతన సంవత్సరం",
+      "greetingTe": "నూతన సంవత్సర శుభాకాంక్షలు",
+      "backgrounds": [
+        "newyear-ca31c9c164.webp",
+        "newyear-c043324e5d.webp",
+        "newyear-7abd2b8bcf.webp"
+      ]
+    }
+  ]
+}
